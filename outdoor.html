@@ -7,8 +7,8 @@
     /* light theme only (CD decision 2026-10-26); dark styles are kept but unused */
     document.documentElement.dataset.site = 'light';
   </script>
-  <title>Outdoor solutions — Arte del Lusso</title>
-  <meta name="description" content="Awnings, pergolas and screens." />
+  <title>Awnings, pergolas &amp; outdoor screens, Marbella — Arte del Lusso</title>
+  <meta name="description" content="Awnings, pergolas and outdoor screens for terraces and gardens on the Costa del Sol. See the systems in our San Pedro de Alcántara showroom and plan your outdoor space with us." />
   <link rel="icon" href="favicon.svg" type="image/svg+xml" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -19,25 +19,49 @@
 <div data-barba="wrapper">
   <!-- @include partials/shell-top.html -->
 
+  <!-- Content: content/outdoor.json (solutions, considerations, process, FAQ). Section layout lives here. -->
   <main data-barba="container" data-barba-namespace="outdoor">
-    <!-- 1. INTRO -->
-    <section class="section page-hero theme_on-dark" data-bg="dark">
-      <svg class="bg-lines" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true" data-bg-lines>
-        <line x1="50" y1="0" x2="50" y2="100" />      </svg>
-      <div class="container page-hero_c">
-        <nav class="breadcrumb l1" aria-label="Breadcrumb" data-hero-fade><a href="index.html">Arte</a> / <a href="solutions.html">Solutions</a> / Outdoor</nav>
-        <h1 class="a2 page-hero_title" data-hero-title>More time outside.</h1>
-        <div class="grid page-hero_b">
-          <div class="page-hero_text" data-hero-fade>
-            <p class="p1">Shading and outdoor systems that help terraces and gardens work comfortably through the seasons.</p>
-            <a href="contact.html" class="link-line" data-hover-roll><span class="nav-item_label"><span class="l1">Discuss an outdoor space</span><span class="l1">Discuss an outdoor space</span></span><span class="dot"></span></a>
+    <!-- 1. HERO: client footage of a completed installation -->
+    <section class="section hero is-short theme_on-color" data-bg="color">
+      <div class="hero_bg" data-hero-bg>
+        <video class="img" poster="video/outdoor-poster.jpg" muted loop playsinline preload="metadata" data-inview-play aria-label="Retractable awnings extending over the terrace and garden of a villa"><source src="video/outdoor.mp4" type="video/mp4" /></video>
+        <div class="hero_shade"></div>
+        <div class="grad-top"></div>
+        <div class="grad-bot"></div>
+      </div>
+      <div class="container hero_c">
+        <div class="grid hero_b">
+          <nav class="breadcrumb l1 hero_eyebrow" aria-label="Breadcrumb" data-hero-fade><a href="index.html">Arte</a> / <a href="solutions.html">Solutions</a> / Outdoor</nav>
+          <h1 class="h1 hero_title" data-hero-title>Awnings, pergolas &amp; outdoor screens</h1>
+          <div class="hero_text" data-hero-fade>
+            <p class="p1">Shade, shelter and privacy for terraces and gardens on the Costa del Sol — so you can spend more time outside.</p>
+            <div class="svc-actions">
+              <a href="contact.html?interest=outdoor" class="link-line" data-hover-roll><span class="nav-item_label"><span class="l1">Discuss your terrace</span><span class="l1">Discuss your terrace</span></span><span class="dot"></span></a>
+              <a href="showroom-outdoor.html" class="link-line" data-hover-roll><span class="nav-item_label"><span class="l1">Visit the outdoor showroom</span><span class="l1">Visit the outdoor showroom</span></span></a>
+            </div>
           </div>
+          <p class="hero_meta l1" data-hero-fade>Retractable awnings · A completed ARTE installation</p>
+          <button type="button" class="hero_scroll l1 sol-out_toggle svc-hero_toggle" data-video-toggle>Pause video</button>
         </div>
       </div>
     </section>
-    <section class="section page-media theme_on-color" data-bg="color">
-      <div class="page-media_img img-w" data-parallax-bg><img src="img/montemayor.jpg" alt="Completed villa project on the Costa del Sol" class="img" /></div>
-    </section>
+
+    <!-- On this page -->
+    <nav class="section sol-index" data-bg="light" aria-label="On this page">
+      <div class="container">
+        <div class="grid sol-index_g">
+          <div class="l1 text-muted sol-index_label">On this page</div>
+          <ul class="sol-index_list svc-index_list">
+            <li><a href="#awnings" class="l1 sol-index_link">Awnings</a></li>
+            <li><a href="#pergolas" class="l1 sol-index_link">Pergolas</a></li>
+            <li><a href="#screens" class="l1 sol-index_link">Outdoor screens</a></li>
+            <li><a href="#considerations" class="l1 sol-index_link">Before you choose</a></li>
+            <li><a href="#showroom" class="l1 sol-index_link">Showroom</a></li>
+            <li><a href="#faq" class="l1 sol-index_link">Questions</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
 
     <!-- 2. THE POSSIBILITIES: scroll-drawn sketch -->
     <section class="section arch" data-bg="light">
@@ -57,34 +81,132 @@
       </div>
     </section>
 
-    <!-- 3. SOLUTIONS -->
-    <section class="section values theme_on-dark" data-bg="dark">
+    <!-- 3. THREE WAYS TO SHADE: awnings (real installation) + text entries -->
+    <section class="section svc-ways" data-bg="light" id="solutions-outdoor">
       <div class="container">
-        <div class="u-128"></div>
-        <div class="l1 section-eyebrow">02 / Solutions</div>
-        <div class="u-48"></div>
-        <div class="grid values_grid">
-          <div class="value" id="awnings" data-reveal-fade><div class="l1">01</div><h3 class="h2">Awnings</h3><p class="p1">Flexible shade for terraces, windows and outdoor seating.</p></div>
-          <div class="value" id="pergolas" data-reveal-fade><div class="l1">02</div><h3 class="h2">Pergolas</h3><p class="p1">A more defined outdoor space, tailored to the architecture.</p></div>
-          <div class="value" id="screens" data-reveal-fade><div class="l1">03</div><h3 class="h2">Screens</h3><p class="p1">Light, privacy and protection considered together.</p></div>
+        <div class="u-96"></div>
+        <div class="grid sol-head">
+          <div class="l1 sol-head_eyebrow">02 / Three ways to shade</div>
+          <h2 class="h1 sol-head_title" data-reveal>Choose by how you use the space.</h2>
+          <p class="p1 sol-head_text" data-reveal-fade>Shade for long lunches, a sheltered outdoor room or privacy on one side: each starts from a different need, and many terraces combine them.</p>
+        </div>
+        <div class="u-96"></div>
+        <div class="grid svc-ways_g">
+          <!-- @each content/outdoor.json#lead partials/solution/option.html -->
+          <div class="svc-ways_list"><!-- @each content/outdoor.json#entries partials/solution/entry.html --></div>
         </div>
         <div class="u-128"></div>
       </div>
     </section>
 
-    <!-- 4. CTA (client video) -->
-    <section class="section cta theme_on-color" data-bg="color">
-      <div class="cta_bg img-w" data-parallax-bg><video class="img" src="video/outdoor.mp4" poster="video/outdoor-poster.jpg" autoplay muted loop playsinline preload="metadata" aria-hidden="true"></video><div class="overlay-30"></div></div>
+    <!-- 4. BEFORE YOU CHOOSE: wide installation still + considerations grid -->
+    <section class="section svc-consider" data-bg="light" id="considerations">
+      <div class="container">
+        <div class="grid sol-head">
+          <div class="l1 sol-head_eyebrow">03 / Before you choose</div>
+          <h2 class="h1 sol-head_title" data-reveal>What to think about outside.</h2>
+        </div>
+        <div class="u-96"></div>
+        <figure class="svc-wide">
+          <div class="img-w" data-clip-reveal data-parallax-img><img src="img/outdoor/awnings-terrace.jpg" alt="Three retractable awnings shading the terrace of a villa, seen from above the garden" class="img" loading="lazy" /></div>
+          <figcaption class="l1 text-muted">Awnings over a garden terrace · A completed ARTE installation</figcaption>
+        </figure>
+        <div class="u-96"></div>
+        <dl class="grid svc-consider_g"><!-- @each content/outdoor.json#considerations partials/solution/consideration.html --></dl>
+        <div class="u-128"></div>
+      </div>
+    </section>
+
+    <!-- 5. SHOWROOM: see the systems in person -->
+    <section class="section svc-showroom" data-bg="light" id="showroom">
+      <div class="shadow-leaves" data-leaves aria-hidden="true"></div>
+      <div class="container">
+        <div class="u-128"></div>
+        <div class="grid svc-showroom_g">
+          <div class="svc-showroom_media img-w" data-clip-reveal>
+            <video class="img" poster="video/reel-3-poster.jpg" muted loop playsinline preload="metadata" data-inview-play aria-label="An awning opening over a garden terrace"><source src="video/reel-3.mp4" type="video/mp4" /><source src="video/reel-3.webm" type="video/webm" /></video>
+          </div>
+          <div class="svc-showroom_b">
+            <div class="l1">04 / See it in person</div>
+            <h2 class="h1" data-reveal>Visit the outdoor showroom.</h2>
+            <p class="p1" data-reveal-fade>See awnings, pergolas and screens, compare fabrics and talk through your terrace with the team.</p>
+            <dl class="svc-facts" data-reveal-fade>
+              <div class="svc-fact"><dt class="l1 text-muted">Address</dt><dd class="p1">Calle República Checa 19, San Pedro de Alcántara</dd></div>
+              <div class="svc-fact"><dt class="l1 text-muted">Opening hours</dt><dd class="p1">Mon–Fri · 10:00–14:00</dd></div>
+            </dl>
+            <div class="svc-actions">
+              <a href="contact.html?visit=outdoor&amp;interest=outdoor" class="link-line" data-hover-roll><span class="nav-item_label"><span class="l1">Plan your visit</span><span class="l1">Plan your visit</span></span><span class="dot"></span></a>
+              <a href="showroom-outdoor.html" class="link-line" data-hover-roll><span class="nav-item_label"><span class="l1">Showroom details</span><span class="l1">Showroom details</span></span></a>
+              <a href="https://www.google.com/maps/dir/?api=1&amp;destination=Calle+Rep%C3%BAblica+Checa+19%2C+29670+San+Pedro+de+Alc%C3%A1ntara%2C+M%C3%A1laga%2C+Spain" class="link-line" target="_blank" rel="noopener" data-barba-prevent data-hover-roll><span class="nav-item_label"><span class="l1">Directions (opens in a new tab)</span><span class="l1">Directions (opens in a new tab)</span></span></a>
+            </div>
+            <button type="button" class="l1 sol-out_toggle svc-showroom_toggle" data-video-toggle>Pause video</button>
+          </div>
+        </div>
+        <div class="u-128"></div>
+      </div>
+    </section>
+
+    <!-- 6. PROCESS + professional route -->
+    <section class="section svc-process" data-bg="light" id="process">
+      <div class="container">
+        <div class="u-128"></div>
+        <div class="grid sol-head">
+          <div class="l1 sol-head_eyebrow">05 / From survey to installation</div>
+          <h2 class="h1 sol-head_title" data-reveal>Planned around your terrace.</h2>
+        </div>
+        <div class="u-96"></div>
+        <ol class="grid sol-steps"><!-- @each content/outdoor.json#process partials/solutions/process-step.html --></ol>
+        <div class="u-128"></div>
+        <div class="grid svc-pro" data-reveal-fade>
+          <div class="l1 text-muted svc-pro_label">For architects, designers &amp; developers</div>
+          <div class="svc-pro_b">
+            <h2 class="h2">Shading for a development or client project?</h2>
+            <p class="p1">Explore product information on our professional site, or speak to our team about surveys, specification and coordination on site.</p>
+          </div>
+          <div class="svc-actions svc-pro_actions">
+            <a href="https://partners.artedellusso.es/en" class="link-line" target="_blank" rel="noopener" data-barba-prevent data-hover-roll><span class="nav-item_label"><span class="l1">Professional site (opens in a new tab)</span><span class="l1">Professional site (opens in a new tab)</span></span></a>
+            <a href="contact.html?type=professional&amp;interest=outdoor" class="link-line" data-hover-roll><span class="nav-item_label"><span class="l1">Speak to the team</span><span class="l1">Speak to the team</span></span></a>
+          </div>
+        </div>
+        <div class="u-128"></div>
+      </div>
+    </section>
+
+    <!-- 7. FAQ (native <details>; entries in content/outdoor.json) -->
+    <section class="section svc-faq" data-bg="light" id="faq">
+      <div class="container">
+        <div class="u-128"></div>
+        <div class="grid details_g">
+          <div class="details_head svc-faq_head">
+            <div class="l1">06 / Questions &amp; answers</div>
+            <h2 class="h1" data-reveal>Outdoor shading, answered.</h2>
+            <p class="p1 text-muted">Something else on your mind? Our team is happy to help.</p>
+            <a href="contact.html?interest=outdoor" class="link-line" data-hover-roll><span class="nav-item_label"><span class="l1">Ask a question</span><span class="l1">Ask a question</span></span></a>
+          </div>
+          <div class="svc-faq_list"><!-- @each content/outdoor.json#faq partials/solution/faq-item.html --></div>
+        </div>
+        <div class="u-128"></div>
+      </div>
+      <!-- @faq-schema content/outdoor.json#faq -->
+    </section>
+
+    <!-- 8. CONSULTATION / SHOWROOM -->
+    <section class="section cta is-plain" data-bg="light">
+      <!-- @include partials/bg-logo.html -->
       <div class="container cta_c">
         <div class="u-128"></div>
         <div class="grid">
-          <div class="l1 cta_eyebrow">Start with your space</div>
-          <h2 class="h1 cta_title" data-reveal>Make more of the outdoors.</h2>
+          <div class="l1 cta_eyebrow">Start with your terrace</div>
+          <h2 class="h1 cta_title" data-reveal>Let’s plan your outdoor space.</h2>
+          <p class="p1 cta_lede" data-reveal-fade>Send us a photo or a plan, meet us at your property or visit the outdoor showroom in San Pedro de Alcántara.</p>
         </div>
         <div class="u-96"></div>
-        <div class="grid"><div class="cta_desc">
-          <a href="contact.html" class="link-line" data-hover-roll><span class="nav-item_label"><span class="l1">Book a consultation</span><span class="l1">Book a consultation</span></span><span class="dot"></span></a>
-        </div></div>
+        <div class="grid">
+          <div class="cta_desc">
+            <a href="contact.html?interest=outdoor" class="link-line" data-hover-roll><span class="nav-item_label"><span class="l1">Book a consultation</span><span class="l1">Book a consultation</span></span><span class="dot"></span></a>
+            <a href="showroom-outdoor.html" class="link-line" data-hover-roll><span class="nav-item_label"><span class="l1">Visit the showroom</span><span class="l1">Visit the showroom</span></span></a>
+          </div>
+        </div>
         <div class="u-128"></div>
       </div>
     </section>

@@ -29,6 +29,7 @@ Prototype website for Arte del Lusso (curtains, blinds, outdoor shading, carpets
 | Solutions page copy: motorisation note | CD + client | Confirm “Motorisation can be added to many awnings, screens and blinds” |
 | Curtains page facts (FAQ + imagery) | Client | Each FAQ entry in `content/curtains.json` has a `confirm` note (measuring/installation charges, lead times, motorised systems, limits, care services, aftersales terms); plus the `confirm` list at the end of that file |
 | Curtain brochures / catalogues | Client | Not published yet; page links to the partner site and a professional enquiry instead of downloads |
+| Outdoor page facts and imagery | Client | FAQ `confirm` notes in `content/outdoor.json` (survey/installation charges, motorisation and wind guidance, approvals wording, lead times, maintenance, aftersales); name the villa in the awning footage; pergola and outdoor-screen photography (entries are text-only until then) |
 
 ## Prototype reality
 - Booking form sends nothing; calendar slots are deterministic sample availability; `.ics` download works locally.

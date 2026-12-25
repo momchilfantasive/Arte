@@ -1152,3 +1152,39 @@ html[data-site="light"] .fluid-cursor { mix-blend-mode: multiply; opacity: 0.5; 
   .svc-faq_q { grid-template-columns: 2.25rem 1fr auto; padding: 1.25rem 0; }
   .svc-faq_a { padding-left: 2.25rem; }
 }
+
+/* Solution page — outdoor variant (outdoor.html) */
+.svc-hero_toggle { justify-self: end; }
+.svc-ways_g { row-gap: 4rem; align-items: start; }
+.svc-ways_g .svc-option.is-lead { grid-column: 1 / span 5; }
+.svc-ways_g .svc-option.is-lead .svc-option_img { aspect-ratio: 4 / 5; }
+.svc-ways_list { grid-column: 7 / span 6; display: grid; gap: 4rem; align-content: start; padding-top: 6rem; }
+.svc-entry { display: grid; gap: 0.75rem; justify-items: start; padding-top: 1.5rem; border-top: 1px solid var(--line); }
+.svc-entry .link-line { margin-top: 0.75rem; }
+.svc-wide { margin: 0; display: grid; gap: 0.75rem; }
+.svc-wide .img-w { aspect-ratio: 16 / 9; }
+.svc-consider_g { margin: 0; row-gap: 3rem; }
+.svc-consider_item { grid-column: span 4; display: grid; gap: 0.75rem; align-content: start; padding-top: 1.5rem; border-top: 1px solid var(--line); }
+.svc-consider_item dt { display: grid; gap: 0.5rem; }
+.svc-consider_item dd { margin: 0; max-width: 26rem; }
+.svc-showroom .container { position: relative; z-index: 1; }
+.svc-showroom_g { row-gap: 3rem; align-items: center; }
+.svc-showroom_media { grid-column: 2 / span 4; aspect-ratio: 9 / 16; max-height: 86vh; }
+.svc-showroom_b { grid-column: 7 / span 6; display: grid; gap: 1.5rem; justify-items: start; }
+.svc-showroom_b .svc-facts { width: 100%; }
+.svc-showroom_toggle { grid-column: auto; justify-self: start; margin-top: 0.5rem; }
+@media (min-width: 768px) and (max-width: 1279px) {
+  .svc-ways_g .svc-option.is-lead { grid-column: 1 / span 6; }
+  .svc-ways_list { grid-column: 7 / span 6; padding-top: 3rem; }
+  .svc-consider_item { grid-column: span 6; }
+  .svc-showroom_media { grid-column: 1 / span 5; }
+  .svc-showroom_b { grid-column: 7 / span 6; }
+}
+@media (max-width: 767px) {
+  .svc-hero_toggle { justify-self: start; }
+  .svc-ways_g .svc-option.is-lead, .svc-ways_list { grid-column: 1 / -1; }
+  .svc-ways_list { padding-top: 0; gap: 3rem; }
+  .svc-consider_item { grid-column: 1 / -1; }
+  .svc-showroom_media { grid-column: 1 / span 3; max-height: none; }
+  .svc-showroom_b { grid-column: 1 / -1; }
+}

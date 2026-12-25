@@ -9,6 +9,8 @@ const viewports = [
   { id: 'desktop-1440', use: { viewport: { width: 1440, height: 900 } } },
 ];
 const engines = ['chromium', 'webkit'];
+// Containers whose Chromium build differs from Playwright's pinned one: QA_CHROMIUM_PATH=/opt/pw-browsers/chromium
+const launch = (engine) => (engine === 'chromium' && process.env.QA_CHROMIUM_PATH ? { launchOptions: { executablePath: process.env.QA_CHROMIUM_PATH } } : {});
 // npm run qa:quick → @quick-tagged tests on the everyday devices only
 const QUICK = !!process.env.QA_QUICK;
 const quickProjects = ['chromium-ipad-1180', 'chromium-phone-390', 'chromium-reduced-1180'];
@@ -33,14 +35,14 @@ export default defineConfig({
       viewports.map((v) => ({
         name: `${engine}-${v.id}`,
         testIgnore: /reduced-motion/,
-        use: { browserName: engine, ...v.use },
+        use: { browserName: engine, ...launch(engine), ...v.use },
       }))
     ),
     // Reduced-motion pass (iPad landscape size) for each engine
     ...engines.map((engine) => ({
       name: `${engine}-reduced-1180`,
       testMatch: /reduced-motion/,
-      use: { browserName: engine, viewport: { width: 1180, height: 820 }, hasTouch: true, contextOptions: { reducedMotion: 'reduce' } },
+      use: { browserName: engine, ...launch(engine), viewport: { width: 1180, height: 820 }, hasTouch: true, contextOptions: { reducedMotion: 'reduce' } },
     })),
   ].filter((p) => !QUICK || quickProjects.includes(p.name)),
   webServer: process.env.QA_BASE_URL ? undefined : {

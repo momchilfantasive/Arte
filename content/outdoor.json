@@ -1,0 +1,131 @@
+{
+  "_note": "Outdoor solutions page content (rendered at build time by @each / @faq-schema in vite.config.js). Plain text only. 'confirm' lists facts the client must confirm before launch; it is never rendered. Images in img/outdoor/ are stills taken from the client's own installation footage (video/outdoor.mp4).",
+  "lead": [
+    {
+      "id": "awnings",
+      "layout": "is-lead",
+      "name": "Awnings",
+      "description": "Flexible shade that opens when you want it and folds away when you don’t — for terraces, windows and outdoor seating.",
+      "goodFor": "Terraces · Outdoor dining · Large windows",
+      "image": "img/outdoor/awning-detail.jpg",
+      "alt": "The view from under an extended awning across a garden and pool towards the hills"
+    }
+  ],
+  "entries": [
+    {
+      "id": "pergolas",
+      "name": "Pergolas",
+      "description": "A more defined outdoor room, tailored to the architecture, for shade and shelter over a terrace or garden.",
+      "goodFor": "Outdoor living rooms · Year-round use · Gardens",
+      "num": "02",
+      "href": "contact.html?interest=outdoor",
+      "linkLabel": "Ask about pergolas"
+    },
+    {
+      "id": "screens",
+      "name": "Outdoor screens",
+      "description": "Vertical shade for openings, porches and terraces, adding privacy and softening the light where you need it.",
+      "goodFor": "Porches · Side-facing terraces · Privacy",
+      "num": "03",
+      "href": "contact.html?interest=outdoor",
+      "linkLabel": "Ask about outdoor screens"
+    }
+  ],
+  "considerations": [
+    {
+      "name": "Sun & orientation",
+      "description": "Where the sun falls through the day decides how much shade you need, and from which side."
+    },
+    {
+      "name": "Exposure",
+      "description": "Open, sea-facing or windy terraces need a different approach from sheltered ones. We look at the setting before suggesting a system."
+    },
+    {
+      "name": "Fixing & structure",
+      "description": "Wall, ceiling or free-standing: the right fixing depends on the façade, the terrace and what the structure can carry."
+    },
+    {
+      "name": "Fabric & colour",
+      "description": "Outdoor fabrics change the light and the look of the house. Compare samples in the setting or in our outdoor showroom."
+    },
+    {
+      "name": "Manual or motorised",
+      "description": "Many systems can be operated by hand or with a motor, which makes large awnings and screens easier to use every day."
+    },
+    {
+      "name": "Community approval",
+      "description": "In apartments and gated communities, visible changes to the façade may need approval. We can help you prepare the details."
+    }
+  ],
+  "process": [
+    {
+      "name": "Talk about the space",
+      "description": "How you use the terrace, when you want shade and what matters most to you."
+    },
+    {
+      "name": "Survey the terrace",
+      "description": "We look at the orientation, the exposure and the fixing points, and take measurements."
+    },
+    {
+      "name": "Choose & propose",
+      "description": "Compare systems, fabrics and colours, then receive a proposal for supply and installation."
+    },
+    {
+      "name": "Install & support",
+      "description": "Careful installation, a run-through of how it works and a direct contact afterwards."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Should I choose an awning, a pergola or an outdoor screen?",
+      "a": "Awnings give flexible shade that retracts when you don’t need it. Pergolas create a more defined outdoor room. Screens shade and add privacy on vertical openings. Many terraces combine them; we’ll suggest what fits the way you use the space.",
+      "confirm": "General guidance; confirm the pergola types offered (e.g. fixed or adjustable roofs) before adding detail."
+    },
+    {
+      "q": "Can I see the systems and fabrics before I decide?",
+      "a": "Yes. Our outdoor showroom in San Pedro de Alcántara has awnings, pergolas and screens to look at, along with fabric samples. We can also bring samples when we visit your property.",
+      "confirm": "Confirm which systems are on display and whether samples are brought on site visits."
+    },
+    {
+      "q": "Do you measure and install?",
+      "a": "Yes. We survey the terrace, take measurements and install the system, so the product, fixing and finish are planned together. The details and costs are set out in your proposal.",
+      "confirm": "Confirm whether the survey is charged and how installation is quoted."
+    },
+    {
+      "q": "Can awnings and screens be motorised?",
+      "a": "Many awnings and screens can be fitted with a motor, which is especially practical for large systems. Whether it suits your terrace depends on the product and the power supply, and we’ll advise on the options.",
+      "confirm": "Confirm motorised and automation options offered (remote, sensors); do not name brands until confirmed."
+    },
+    {
+      "q": "What about wind?",
+      "a": "Awnings and screens are made for shade, and how exposed your terrace is affects which systems are suitable and how they should be used. We look at the setting during the survey and explain how to use your system safely.",
+      "confirm": "Confirm any wind-related guidance or options the client wants to state; avoid ratings or guarantees until confirmed."
+    },
+    {
+      "q": "Do I need permission for an awning or pergola?",
+      "a": "It depends on the property. In apartments and gated communities, visible changes to the façade often need the community’s approval, and some installations may need local permission. We can help you prepare the details for that conversation.",
+      "confirm": "Confirm the wording; ARTE does not provide legal advice — confirm what support is offered with approvals."
+    },
+    {
+      "q": "What affects the price?",
+      "a": "The system, its size, the fabric, the type of fixing, whether it is motorised and the installation itself. After the survey, we prepare a proposal so you can compare options before deciding.",
+      "confirm": "Do not add prices or ranges without client approval."
+    },
+    {
+      "q": "How long does it take?",
+      "a": "It depends on the system and the scope of the project. Once the selection is made, we’ll give you an estimated timeline for manufacture and installation.",
+      "confirm": "Provide typical lead times if the client wants to publish them."
+    },
+    {
+      "q": "How do I look after outdoor fabrics and systems?",
+      "a": "Care depends on the fabric and the system. We’ll explain how to use and look after yours at installation, and you can contact us with questions or for support afterwards.",
+      "confirm": "Confirm whether ARTE offers seasonal maintenance, cleaning or repair services, and aftersales terms or guarantees."
+    }
+  ],
+  "confirm": [
+    "Project name, location and solutions for the villa in the outdoor footage (video/outdoor.mp4) and the stills taken from it; currently described only as a completed ARTE installation.",
+    "Outdoor showroom address and hours (taken from artedellusso.es/contacts).",
+    "Photography of pergolas and outdoor screens; until then those entries are text-only.",
+    "Outdoor brochures or catalogues that may be published."
+  ]
+}
