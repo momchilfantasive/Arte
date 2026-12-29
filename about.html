@@ -56,21 +56,27 @@
       </div>
     </section>
 
-    <!-- 3. FOUNDER -->
+    <!-- 3. FOUNDER'S WORDS (the portrait is in the team section below) -->
     <section class="section abt" data-bg="light">
       <div class="container">
-        <div class="grid pover_g">
-          <figure class="pover_b abt_q">
-            <blockquote class="h2">“From our very first project to today, Arte del Lusso has been built on craftsmanship, creativity, and care. I’m proud of the team behind every design — and grateful to the clients who’ve trusted us to bring their vision to life.”</blockquote>
-            <figcaption><p class="h3">Svetlana Sukhotina</p><p class="p1 text-muted">CEO &amp; Creative Director</p></figcaption>
-          </figure>
-          <div class="pover_img img-w" data-clip-reveal data-parallax-img><img src="img/about/svetlana.jpg" alt="Svetlana Sukhotina, CEO and Creative Director of Arte del Lusso" class="img" loading="lazy" /></div>
-        </div>
+        <figure class="abt_say" data-reveal-fade>
+          <blockquote class="h1">“From our very first project to today, Arte del Lusso has been built on craftsmanship, creativity, and care. As CEO and Creative Director, I’m proud of the team behind every design — and grateful to the clients who’ve trusted us to bring their vision to life.”</blockquote>
+          <figcaption><a href="team-svetlana-sukhotina.html" class="link-line" data-hover-roll><span class="nav-item_label"><span class="l1">Meet Svetlana Sukhotina</span><span class="l1">Meet Svetlana Sukhotina</span></span></a></figcaption>
+        </figure>
         <div class="u-128"></div>
       </div>
     </section>
 
-    <!-- 4. HOW WE WORK -->
+    <!-- 4. TEAM (content/team.json) -->
+    <section class="section abt" data-bg="light" id="team">
+      <div class="container">
+        <h2 class="h1 abt_team-t" data-reveal>The people you’ll meet</h2>
+        <ul class="abt_team" data-reveal-fade><!-- @each content/team.json#people partials/team/card-{{type}}.html --></ul>
+        <div class="u-128"></div>
+      </div>
+    </section>
+
+    <!-- 5. HOW WE WORK -->
     <section class="section abt" data-bg="light">
       <div class="container">
         <div class="grid pover_g is-reverse">

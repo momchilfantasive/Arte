@@ -1,0 +1,27 @@
+{
+  "_note": "Team cards on About. type 'page' links to team-<slug>.html (needs content/team/<slug>.json); 'soon' is a placeholder until the client sends name, role and photo.",
+  "people": [
+    {
+      "type": "page",
+      "slug": "svetlana-sukhotina",
+      "name": "Svetlana Sukhotina",
+      "role": "CEO & Creative Director",
+      "image": "img/about/svetlana-portrait.jpg"
+    },
+    {
+      "type": "soon",
+      "name": "Name to come",
+      "role": "Role to come"
+    },
+    {
+      "type": "soon",
+      "name": "Name to come",
+      "role": "Role to come"
+    },
+    {
+      "type": "soon",
+      "name": "Name to come",
+      "role": "Role to come"
+    }
+  ]
+}

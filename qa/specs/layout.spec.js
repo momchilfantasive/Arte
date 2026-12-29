@@ -1,7 +1,7 @@
 // Responsive layout & typography on every page: overflow, gutters, minimum text sizes.
 import { test, expect, open, stateShot } from '../helpers.js';
 
-const pages = ['/', '/solutions.html', '/curtains.html', '/villa-albinoni.html', '/outdoor.html', '/projects.html', '/showrooms.html', '/showroom-interiors.html', '/about.html', '/journal.html', '/journal-curtains-vs-blinds.html', '/privacy-policy.html', '/contact.html'];
+const pages = ['/', '/solutions.html', '/curtains.html', '/villa-albinoni.html', '/outdoor.html', '/projects.html', '/showrooms.html', '/showroom-interiors.html', '/about.html', '/team-svetlana-sukhotina.html', '/journal.html', '/journal-curtains-vs-blinds.html', '/privacy-policy.html', '/contact.html'];
 
 const quick = ['/', '/solutions.html', '/contact.html']; // home (all scenes) + booking
 

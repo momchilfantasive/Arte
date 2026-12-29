@@ -35,6 +35,7 @@ const htmlInclude = () => ({
 const COLLECTIONS = [
   { template: 'article.html', dir: 'content/blog/en', prefix: 'journal-' },
   { template: 'legal.html', dir: 'content/legal', prefix: '' },
+  { template: 'person.html', dir: 'content/team', prefix: 'team-' },
 ];
 const SITE_TOPICS = { curtains: ['Curtains', 'curtains.html', 'Curtains & voiles'], blinds: ['Blinds', 'solutions.html#blinds', 'Blinds & screens'],
   outdoor: ['Outdoor', 'outdoor.html', 'Outdoor solutions'], interiors: ['Interiors', 'solutions.html', 'our solutions'],
@@ -44,7 +45,11 @@ const card = (a) => read('partials/journal/card.html').replace(/\{\{(\w+)\}\}/g,
 const articles = () => JSON.parse(read('content/blog/index.json')).en;
 const contents = (body) => [...body.matchAll(/<h2 id="([^"]+)">([\s\S]*?)<\/h2>/g)].map(([, id, t]) => `<li><a href="#${id}">${t.replace(/<[^>]+>/g, '')}</a></li>`).join('');
 function fillPage(tpl, item) {
-  const d = { ...item, body: item.body, contents: contents(item.body) };
+  const d = { ...item, body: item.body, contents: contents(item.body ?? '') };
+  if (item.articlesBy) {
+    const by = articles().filter((a) => JSON.parse(read(`content/blog/en/${a.slug}.json`)).author === item.articlesBy);
+    d.related = by.slice(0, 3).map(card).join('');
+  }
   if (item.topic) {
     const [topicName, topicHref, topicTitle] = SITE_TOPICS[item.topic];
     const others = articles().filter((a) => a.slug !== item.slug);
@@ -100,6 +105,7 @@ export default defineConfig({
         journal: resolve(import.meta.dirname, 'journal.html'),
         article: resolve(import.meta.dirname, 'article.html'),
         legal: resolve(import.meta.dirname, 'legal.html'),
+        person: resolve(import.meta.dirname, 'person.html'),
       },
     },
   },

@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <script>
+    /* light theme only (CD decision 2026-10-26); dark styles are kept but unused */
+    document.documentElement.dataset.site = 'light';
+  </script>
+  <title>{{name}}, {{role}} — Arte del Lusso</title>
+  <meta name="description" content="{{summary}}" />
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500&family=Newsreader:opsz,wght@6..72,300;6..72,400&display=swap" rel="stylesheet" />
+  <script type="module" src="./src/js/main.js"></script>
+</head>
+<body>
+<div data-barba="wrapper">
+  <!-- @include partials/shell-top.html -->
+
+  <main data-barba="container" data-barba-namespace="person">
+    <!-- Template: one page per file in content/team -->
+    <section class="section person" data-bg="light">
+      <div class="container">
+        <div class="grid pover_g">
+          <div class="pover_img img-w"><img src="{{image}}" alt="{{alt}}" class="img" /></div>
+          <div class="pover_b">
+            <div class="pover_t">
+              <nav class="breadcrumb l1" aria-label="Breadcrumb" data-hero-fade><a href="about.html#team">Our team</a> / {{name}}</nav>
+              <h1 class="a2 person_name" data-hero-title>{{name}}</h1>
+              <p class="h3 text-muted" data-hero-fade>{{role}}</p>
+              <p class="p1 person_intro" data-hero-fade>{{intro}}</p>
+            </div>
+            <blockquote class="h2 person_quote" data-hero-fade>“{{quote}}”</blockquote>
+          </div>
+        </div>
+        <div class="u-128"></div>
+      </div>
+    </section>
+
+    <section class="section" data-bg="light">
+      <div class="container">
+        <h2 class="h2">From the Journal, by {{firstName}}</h2>
+        <div class="jr_grid">{{{related}}}</div>
+        <div class="u-96"></div>
+      </div>
+    </section>
+
+    <section class="section cta is-plain" data-bg="light">
+      <!-- @include partials/bg-logo.html -->
+      <div class="container cta_c">
+        <div class="u-128"></div>
+        <div class="grid">
+          <div class="l1 cta_eyebrow">Come and meet us</div>
+          <h2 class="h1 cta_title" data-reveal>Tell us about your space.</h2>
+          <p class="p1 cta_lede" data-reveal-fade>We recommend booking ahead, especially from April to September.</p>
+        </div>
+        <div class="u-48"></div>
+        <div class="grid"><div class="cta_desc"><a href="contact.html" class="link-line" data-hover-roll><span class="nav-item_label"><span class="l1">Book a consultation</span><span class="l1">Book a consultation</span></span><span class="dot"></span></a><a href="showrooms.html" class="link-line" data-hover-roll><span class="nav-item_label"><span class="l1">Visit our showrooms</span><span class="l1">Visit our showrooms</span></span></a></div></div>
+        <div class="u-128"></div>
+      </div>
+    </section>
+
+    <!-- @include partials/footer.html -->
+  </main>
+
+  <!-- @include partials/shell-bottom.html -->
+</div>
+</body>
+</html>

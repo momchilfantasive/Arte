@@ -22,6 +22,7 @@ Prototype website for Arte del Lusso (curtains, blinds, outdoor shading, carpets
 - Current site audit and gaps: `docs/content-audit.md`.
 
 - Languages: English and Spanish certain, Russian to be confirmed (CD, 2026-12-29). CMS: Sanity, after layout approval. The whole blog must be migrated.
+- Team: 4 cards on About (`content/team.json`), one page per person from `person.html` + `content/team/<slug>.json`. Only Svetlana for now; names, roles and photos of the other three are needed from the client.
 - Figures on the About page: 10+ years, 100+ projects (CD; placeholder until the client confirms). Not used: 500+, 5 stars.
 - Blog, legal texts and images are imported by `tools/import-content.py` into `content/blog/{en,es}` and `content/legal` (60 English, 55 Spanish articles; word-for-word check passed). English is published at `journal-<slug>.html`; Spanish waits for the Spanish site.
 - **The preview is hidden from search engines** (`X-Robots-Tag: noindex` in `vercel.json`): remove at launch, and make the old-address redirects permanent.
