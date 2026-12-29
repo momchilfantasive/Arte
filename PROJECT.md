@@ -16,6 +16,8 @@ Prototype website for Arte del Lusso (curtains, blinds, outdoor shading, carpets
 - Footer wordmark removed; wider side gutter.
 - **Light theme only** (CD, 2026-10-26). Switcher removed; dark CSS kept but unused.
 
+- Solution page and project page layouts are **on hold for client review** (CD, 2026-12-29). Once approved they become the official templates; no further category or project pages until then.
+
 ## Open questions and blockers
 | Item | Owner | Next step |
 |---|---|---|
