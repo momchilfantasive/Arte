@@ -56,6 +56,7 @@
             <li><a href="#pergolas" class="l1 sol-index_link">Pergolas</a></li>
             <li><a href="#screens" class="l1 sol-index_link">Outdoor screens</a></li>
             <li><a href="#considerations" class="l1 sol-index_link">Before you choose</a></li>
+            <li><a href="#project" class="l1 sol-index_link">Projects</a></li>
             <li><a href="#showroom" class="l1 sol-index_link">Showroom</a></li>
             <li><a href="#faq" class="l1 sol-index_link">Questions</a></li>
           </ul>
@@ -117,6 +118,29 @@
       </div>
     </section>
 
+    <!-- COMPLETED PROJECTS: carousel, content/projects.json#outdoor -->
+    <section class="section pgal" data-bg="light" id="project" aria-roledescription="carousel" aria-label="Shade in finished terraces.">
+      <ul data-gallery-list data-gallery-title="Completed projects" hidden><!-- @each content/projects.json#outdoor partials/project/card-lightbox.html --></ul>
+      <div class="container">
+        <div class="u-96"></div>
+        <div class="pgal_head">
+          <div class="pgal_title">
+            <div class="l1">04 / Completed projects</div>
+            <h2 class="h1" data-reveal>Shade in finished terraces.</h2>
+          </div>
+          <div class="pgal_nav">
+            <button type="button" class="l1 pgal_btn" data-swiper-prev>Previous</button>
+            <button type="button" class="l1 pgal_btn" data-swiper-next>Next</button>
+          </div>
+        </div>
+      </div>
+      <div class="swiper pgal_swiper" data-swiper>
+        <ul class="swiper-wrapper"><!-- @each content/projects.json#outdoor partials/project/card-{{card}}.html --></ul>
+      </div>
+      <div class="container"><div class="pgal_bar" aria-hidden="true"><span data-swiper-progress></span></div></div>
+      <div class="u-128"></div>
+    </section>
+
     <!-- 5. SHOWROOM: see the systems in person -->
     <section class="section svc-showroom" data-bg="light" id="showroom">
       <div class="shadow-leaves" data-leaves aria-hidden="true"></div>
@@ -127,7 +151,7 @@
             <video class="img" poster="video/reel-3-poster.jpg" muted loop playsinline preload="metadata" data-inview-play aria-label="An awning opening over a garden terrace"><source src="video/reel-3.mp4" type="video/mp4" /><source src="video/reel-3.webm" type="video/webm" /></video>
           </div>
           <div class="svc-showroom_b">
-            <div class="l1">04 / See it in person</div>
+            <div class="l1">05 / See it in person</div>
             <h2 class="h1" data-reveal>Visit the outdoor showroom.</h2>
             <p class="p1" data-reveal-fade>See awnings, pergolas and screens, compare fabrics and talk through your terrace with the team.</p>
             <dl class="svc-facts" data-reveal-fade>
@@ -151,7 +175,7 @@
       <div class="container">
         <div class="u-128"></div>
         <div class="grid sol-head">
-          <div class="l1 sol-head_eyebrow">05 / From survey to installation</div>
+          <div class="l1 sol-head_eyebrow">06 / From survey to installation</div>
           <h2 class="h1 sol-head_title" data-reveal>Planned around your terrace.</h2>
         </div>
         <div class="u-96"></div>
@@ -178,7 +202,7 @@
         <div class="u-128"></div>
         <div class="grid details_g">
           <div class="details_head svc-faq_head">
-            <div class="l1">06 / Questions &amp; answers</div>
+            <div class="l1">07 / Questions &amp; answers</div>
             <h2 class="h1" data-reveal>Outdoor shading, answered.</h2>
             <p class="p1 text-muted">Something else on your mind? Our team is happy to help.</p>
             <a href="contact.html?interest=outdoor" class="link-line" data-hover-roll><span class="nav-item_label"><span class="l1">Ask a question</span><span class="l1">Ask a question</span></span></a>

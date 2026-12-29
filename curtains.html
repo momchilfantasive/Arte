@@ -32,13 +32,12 @@
               <p class="p1">The right light, the privacy you need and a finish that belongs to the room — made for your windows on the Costa del Sol.</p>
               <div class="svc-actions">
                 <a href="contact.html?interest=curtains" class="link-line" data-hover-roll><span class="nav-item_label"><span class="l1">Discuss your room</span><span class="l1">Discuss your room</span></span><span class="dot"></span></a>
-                <a href="#project" class="link-line" data-hover-roll><span class="nav-item_label"><span class="l1">See it in Villa Albinoni</span><span class="l1">See it in Villa Albinoni</span></span></a>
+                <a href="#project" class="link-line" data-hover-roll><span class="nav-item_label"><span class="l1">See completed projects</span><span class="l1">See completed projects</span></span></a>
               </div>
             </div>
           </div>
           <figure class="svc-hero_img">
-            <div class="img-w" data-clip-reveal data-parallax-img><img src="img/albinoni.jpg" alt="Sheer voiles along the full-height windows of an open living space at Villa Albinoni, with the sea beyond" class="img" /></div>
-            <figcaption class="l1 text-muted">Sheer voiles · Villa Albinoni, Marbella</figcaption>
+            <div class="img-w" data-clip-reveal data-parallax-img><img src="img/albinoni.jpg" alt="Sheer voiles along the full-height windows of an open living space, with the sea beyond" class="img" /></div>
           </figure>
         </div>
       </div>
@@ -52,7 +51,7 @@
           <ul class="sol-index_list svc-index_list">
             <li><a href="#options" class="l1 sol-index_link">Options</a></li>
             <li><a href="#details" class="l1 sol-index_link">Details</a></li>
-            <li><a href="#project" class="l1 sol-index_link">In a real project</a></li>
+            <li><a href="#project" class="l1 sol-index_link">Projects</a></li>
             <li><a href="#process" class="l1 sol-index_link">How we work</a></li>
             <li><a href="#faq" class="l1 sol-index_link">Questions</a></li>
           </ul>
@@ -84,12 +83,12 @@
     <!-- 3. IN MOTION: client footage of a completed interior -->
     <section class="section svc-film theme_on-color" data-bg="color">
       <div class="svc-film_media img-w">
-        <video class="img" poster="video/hero-poster.jpg" muted loop playsinline preload="metadata" data-inview-play aria-label="Sheer voiles moving in the daylight of the dining room at Villa in La Quinta"><source src="video/hero.mp4" type="video/mp4" /><source src="video/hero.webm" type="video/webm" /></video>
+        <video class="img" poster="video/hero-poster.jpg" muted loop playsinline preload="metadata" data-inview-play aria-label="Sheer voiles moving in the daylight of a completed dining room"><source src="video/hero.mp4" type="video/mp4" /><source src="video/hero.webm" type="video/webm" /></video>
         <div class="grad-bot"></div>
       </div>
       <div class="container svc-film_c">
         <div class="grid">
-          <p class="l1 svc-film_cap">In motion · Villa in La Quinta, Benahavís</p>
+          <p class="l1 svc-film_cap">In motion · A completed ARTE interior</p>
           <button type="button" class="l1 sol-out_toggle svc-film_toggle" data-video-toggle>Pause video</button>
         </div>
       </div>
@@ -111,29 +110,27 @@
       </div>
     </section>
 
-    <!-- 5. COMPLETED PROJECT: room → treatment → result -->
-    <section class="section svc-project" data-bg="light" id="project">
-      <div class="shadow-leaves" data-leaves aria-hidden="true"></div>
+    <!-- 5. COMPLETED PROJECTS: carousel, content/projects.json#curtains -->
+    <section class="section pgal" data-bg="light" id="project" aria-roledescription="carousel" aria-label="Curtains in finished rooms.">
+      <ul data-gallery-list data-gallery-title="Completed projects" hidden><!-- @each content/projects.json#curtains partials/project/card-lightbox.html --></ul>
       <div class="container">
-        <div class="u-128"></div>
-        <div class="grid sol-head">
-          <div class="l1 sol-head_eyebrow">03 / In a real project · Villa Albinoni, Marbella</div>
-          <h2 class="h1 sol-head_title" data-reveal>From the window to the finished room.</h2>
-          <p class="p1 sol-head_text" data-reveal-fade>A completed ARTE project where sheer voiles shape the light in a contemporary villa.</p>
-        </div>
         <div class="u-96"></div>
-        <div class="grid svc-project_g">
-          <a href="villa-albinoni.html" class="svc-project_main img-w" data-clip-reveal data-parallax-img data-tip="View project" aria-label="Villa Albinoni — view the project"><img src="img/albinoni3.jpg" alt="The living room at Villa Albinoni, with sheer voiles along the double-height glazing" class="img" loading="lazy" /></a>
-          <div class="svc-project_b">
-            <dl class="svc-facts"><!-- @each content/curtains.json#project partials/solution/fact.html --></dl>
-            <div class="svc-actions">
-              <a href="villa-albinoni.html" class="link-line" data-hover-roll><span class="nav-item_label"><span class="l1">Step inside Villa Albinoni</span><span class="l1">Step inside Villa Albinoni</span></span><span class="dot"></span></a>
-              <a href="contact.html?interest=curtains&amp;project=villa-albinoni" class="link-line" data-hover-roll><span class="nav-item_label"><span class="l1">Ask about a similar solution</span><span class="l1">Ask about a similar solution</span></span></a>
-            </div>
+        <div class="pgal_head">
+          <div class="pgal_title">
+            <div class="l1">03 / Completed projects</div>
+            <h2 class="h1" data-reveal>Curtains in finished rooms.</h2>
+          </div>
+          <div class="pgal_nav">
+            <button type="button" class="l1 pgal_btn" data-swiper-prev>Previous</button>
+            <button type="button" class="l1 pgal_btn" data-swiper-next>Next</button>
           </div>
         </div>
-        <div class="u-128"></div>
       </div>
+      <div class="swiper pgal_swiper" data-swiper>
+        <ul class="swiper-wrapper"><!-- @each content/projects.json#curtains partials/project/card-{{card}}.html --></ul>
+      </div>
+      <div class="container"><div class="pgal_bar" aria-hidden="true"><span data-swiper-progress></span></div></div>
+      <div class="u-128"></div>
     </section>
 
     <!-- 6. PROCESS + professional route -->

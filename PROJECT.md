@@ -30,6 +30,7 @@ Prototype website for Arte del Lusso (curtains, blinds, outdoor shading, carpets
 | Curtains page facts (FAQ + imagery) | Client | Each FAQ entry in `content/curtains.json` has a `confirm` note (measuring/installation charges, lead times, motorised systems, limits, care services, aftersales terms); plus the `confirm` list at the end of that file |
 | Curtain brochures / catalogues | Client | Not published yet; page links to the partner site and a professional enquiry instead of downloads |
 | Villa Albinoni page | Client | Architect and interior designer names (shown as “To be confirmed”); real reels to replace the two labelled samples; whether `img/albinoni.jpg` (hero, home, projects, curtains) shows this villa — it is not among the client’s photos of the project |
+| Project carousels on solution pages (built for 15–20 projects each) | Client + CD | Approve naming the projects and designers (`confirm` in `content/projects.json`); only Villa Albinoni has its own page, the rest open the photo full screen until theirs exist |
 | Outdoor page facts and imagery | Client | FAQ `confirm` notes in `content/outdoor.json` (survey/installation charges, motorisation and wind guidance, approvals wording, lead times, maintenance, aftersales); name the villa in the awning footage; pergola and outdoor-screen photography (entries are text-only until then) |
 
 ## Prototype reality

@@ -1,0 +1,24 @@
+{
+  "_note": "Completed projects shown in the carousel of each solution page, one list per solution (@each content/projects.json#curtains). Source of names, facts and photos: partners.artedellusso.es/en/projects. Add a project by adding an entry; there is no limit. 'card': 'photo' opens the picture full screen; once a project has its own page use 'page' and set 'href'. 'shape': '' portrait 3:4, 'is-wide' landscape.",
+  "curtains": [
+    { "card": "photo", "name": "Villa in La Quinta", "place": "Benahavís", "detail": "Single-pinch curtains and sheers", "file": "img/projects/la-quinta.jpg", "alt": "Bedroom with sheer curtains across a full-height window", "shape": "" },
+    { "card": "photo", "name": "Project with Janis Peide", "place": "Marbella", "detail": "Bespoke curtains and sheers", "file": "img/projects/janis-peide.jpg", "alt": "Double-height dining room with long white curtains on both sides of the glazing", "shape": "" },
+    { "card": "photo", "name": "Luxury villa", "place": "Costa del Sol", "detail": "Curtains, sheers and rugs", "file": "img/projects/costa-del-sol.jpg", "alt": "Double-height living room with beige curtains over white sheers", "shape": "" },
+    { "card": "page", "href": "villa-albinoni.html", "name": "Villa Albinoni", "place": "Marbella", "detail": "Custom sheer voiles", "file": "img/albinoni/living-dining.jpg", "alt": "Living and dining space with sheer voiles along the windows", "shape": "" },
+    { "card": "photo", "name": "Villa in Montemayor", "place": "Benahavís", "detail": "Curtains, blinds and voiles", "file": "img/projects/montemayor.jpg", "alt": "White wave curtain behind a black marble dining table", "shape": "" },
+    { "card": "photo", "name": "Villa Madrisa", "place": "Nueva Andalucía", "detail": "Lined curtains", "file": "img/projects/madrisa.jpg", "alt": "Study with cream curtains edged in green around a corner window", "shape": "" },
+    { "card": "photo", "name": "Villa Zarina", "place": "Nueva Andalucía", "detail": "Curtains and voiles", "file": "img/projects/zarina.jpg", "alt": "Translucent curtains falling to the floor beside a grey sofa", "shape": "" },
+    { "card": "photo", "name": "Milla de Oro residence", "place": "Marbella", "detail": "Curtains, voiles and rugs", "file": "img/projects/milla-de-oro.jpg", "alt": "Living room with voiles across the corner windows", "shape": "" },
+    { "card": "photo", "name": "Mediterranean home with Mira", "place": "Estepona", "detail": "Sheer curtains", "file": "img/projects/mira.jpg", "alt": "Bedroom with white sheers beside a textured headboard wall", "shape": "" }
+  ],
+  "outdoor": [
+    { "card": "photo", "name": "Villa Padierna", "place": "Costa del Sol", "detail": "Awnings and outdoor screens", "file": "img/projects/padierna-outdoor.jpg", "alt": "Terrace with a vertical outdoor screen and an awning under a cantilevered upper floor", "shape": "is-wide" },
+    { "card": "photo", "name": "Project with Markilux", "place": "Marbella", "detail": "Three awnings over the terrace", "file": "img/projects/markilux-outdoor.jpg", "alt": "Three wide awnings extended over a terrace above the garden and pool", "shape": "is-wide" },
+    { "card": "photo", "name": "Milla de Oro residence", "place": "Marbella", "detail": "Awning with wind sensor", "file": "img/projects/milla-de-oro-outdoor.jpg", "alt": "View from under an awning over a terrace towards the sea", "shape": "" }
+  ],
+  "confirm": [
+    "Client agrees to name these projects, and the designers in two of them (Janis Peide, Mira), on the main site.",
+    "Wording of 'detail' where the client's page gives no product list: Villa Madrisa, Mediterranean home with Mira (described from the photos).",
+    "Location of Villa Padierna project (not stated on the client's page)."
+  ]
+}
