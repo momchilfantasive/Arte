@@ -107,7 +107,12 @@ html.lenis, html.lenis body { height: auto; }
 }
 
 /* SplitText line masks */
-.split-line { padding-block: 0.12em; margin-block: -0.12em; }
+/* SplitText line masks: extra room above/below so ascenders, accents and descenders aren't clipped
+   (headings use line-height < 1), cancelled by negative margins so the split layout matches the
+   unsplit text exactly — reverting the split after the intro then causes no jump. */
+.split-line-mask { padding-block: 0.18em; margin-block: -0.18em; }
+/* while split: a flex column, so the masks' negative margins don't collapse between siblings */
+:where(*):has(> .split-line-mask) { display: flex; flex-direction: column; }
 
 /* =========================================================================
    Layout primitives
@@ -384,10 +389,11 @@ html.lenis, html.lenis body { height: auto; }
 
 /* Architecture */
 .arch { --sketch: var(--c-dark); }
-.arch_inner { position: relative; z-index: 1; min-height: 140vh; padding-block: 8rem; display: grid; align-content: space-between; }
-.arch_t { position: relative; z-index: 2; }
+.arch_inner { position: relative; z-index: 1; padding-block: 8rem; display: grid; row-gap: 3rem; }
+.arch_t { position: relative; z-index: 2; row-gap: 1rem; }
 .arch_title { grid-column: 7 / span 5; }
-.arch_sketch { position: sticky; top: 10vh; height: 70vh; margin-block: -20vh -10vh; }
+/* The sketch takes its own band between the title and the text (no overlap); it draws as it scrolls through */
+.arch_sketch { aspect-ratio: 1440 / 700; max-height: 62vh; width: 100%; }
 .arch_sketch svg { width: 100%; height: 100%; }
 .arch_sketch path { fill: none; stroke: var(--sketch); stroke-width: 1; vector-effect: non-scaling-stroke; stroke-linecap: round; }
 .arch_sketch .hatch { stroke-opacity: 0.35; }
@@ -397,7 +403,7 @@ html.lenis, html.lenis body { height: auto; }
 .arch_link { grid-column: 7 / span 2; }
 @media (max-width: 767px) {
   .arch_title, .arch_p1, .arch_p2, .arch_link { grid-column: 1 / -1; }
-  .arch_sketch { height: 45vh; }
+  .arch_sketch { max-height: none; }
 }
 
 /* Purpose */
