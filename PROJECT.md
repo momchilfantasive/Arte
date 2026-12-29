@@ -29,6 +29,7 @@ Prototype website for Arte del Lusso (curtains, blinds, outdoor shading, carpets
 | Solutions page copy: motorisation note | CD + client | Confirm “Motorisation can be added to many awnings, screens and blinds” |
 | Curtains page facts (FAQ + imagery) | Client | Each FAQ entry in `content/curtains.json` has a `confirm` note (measuring/installation charges, lead times, motorised systems, limits, care services, aftersales terms); plus the `confirm` list at the end of that file |
 | Curtain brochures / catalogues | Client | Not published yet; page links to the partner site and a professional enquiry instead of downloads |
+| Villa Albinoni page | Client | Architect and interior designer names (shown as “To be confirmed”); real reels to replace the two labelled samples; whether `img/albinoni.jpg` (hero, home, projects, curtains) shows this villa — it is not among the client’s photos of the project |
 | Outdoor page facts and imagery | Client | FAQ `confirm` notes in `content/outdoor.json` (survey/installation charges, motorisation and wind guidance, approvals wording, lead times, maintenance, aftersales); name the villa in the awning footage; pergola and outdoor-screen photography (entries are text-only until then) |
 
 ## Prototype reality
@@ -48,4 +49,4 @@ Prototype website for Arte del Lusso (curtains, blinds, outdoor shading, carpets
 - QA 2026-10-23 (Chromium only; WebKit unavailable here): D1 Prev/Next, D2 reduced motion, D3 cookie-banner overlap fixed and verified. Full `npm run qa` 748 s, 98 pass / 4 expected-fail (D3, before its fix) / 7 skip; after D3: overlaps + consent 16/16 (light), 8/8 (dark); `npm run qa:quick` 106 s, 19 pass / 2 skip. Open: Safari device pass, theme switch covers the hero label on the phone (temporary), dark theme full run. Reports: `qa/reports/2026-10-23.md`, `qa/reports/2026-10-23-fixes.md`. Candidate learnings: fantasive-knowledge PR #4.
 
 ## Session handoff
-Last meaningful change: QA cycle closed 2026-10-23 (fixes D1–D3, `qa:quick`). Resume by reading `qa/reports/2026-10-23-fixes.md` (iteration close section) and the open-items table above.
+Last meaningful change: project page rebuilt around a photo/reel carousel (2026-12-29); facts and photos from partners.artedellusso.es/en/projects/villa-albinoni, which also confirms ARTE curtains in Villa in La Quinta and Montemayor and lists further projects (Zarina, Villa Padierna, Janis Peide, Markilux outdoor and others). Resume from the open-items table above.

@@ -1,0 +1,30 @@
+{
+  "_note": "Villa Albinoni project page (rendered at build time by @each in vite.config.js). Copy this file for the next project. Facts and photos: partners.artedellusso.es/en/projects/villa-albinoni. Gallery 'type' picks the template partials/project/slide-<type>.html; for a reel give the path without extension (needs .mp4, .webm and -poster.jpg). 'confirm' is never rendered.",
+  "facts": [
+    { "name": "Location", "value": "Sierra Blanca, Marbella" },
+    { "name": "Completed", "value": "2025" },
+    { "name": "Architect", "value": "To be confirmed" },
+    { "name": "Interior design", "value": "To be confirmed" },
+    { "name": "Project type", "value": "Private residence" },
+    { "name": "Rooms", "value": "Living areas · Master suite" }
+  ],
+  "gallery": [
+    { "type": "photo", "file": "img/albinoni/living-dining.jpg", "title": "One continuous space", "caption": "Sheer voiles run from the living room through to the dining area." },
+    { "type": "reel", "file": "video/reel-1", "title": "Sample reel", "caption": "Placeholder from another ARTE project, until the Villa Albinoni reel is added." },
+    { "type": "photo", "file": "img/albinoni/dining.jpg", "title": "Light & sheers", "caption": "A translucent layer softens the daylight and keeps the garden in view." },
+    { "type": "photo", "file": "img/albinoni/living-corner.jpg", "title": "Height & proportion", "caption": "Full-height voiles follow the vertical lines of the double-height glazing." },
+    { "type": "photo", "file": "img/albinoni/kitchen.jpg", "title": "Kitchen", "caption": "Open to the living area and its daylight." },
+    { "type": "reel", "file": "video/reel-2", "title": "Sample reel", "caption": "Placeholder from another ARTE project, until the Villa Albinoni reel is added." },
+    { "type": "photo", "file": "img/albinoni/living-windows.jpg", "title": "The living room", "caption": "Voiles frame the view of the garden and the sea." }
+  ],
+  "solutions": [
+    { "name": "Custom sheer voiles", "place": "Living areas", "href": "curtains.html" },
+    { "name": "Motorised blackout blinds", "place": "Master suite", "href": "solutions.html#blinds" },
+    { "name": "Electric curtain tracks", "place": "Everyday operation", "href": "curtains.html#details" }
+  ],
+  "confirm": [
+    "Architect and interior designer (names, permission to credit them).",
+    "Villa Albinoni reels, replacing the two sample reels (video/reel-1, video/reel-2).",
+    "Whether img/albinoni.jpg (page hero, also home, projects and curtains pages) really shows this villa: it is not among the client's photos of the project."
+  ]
+}
