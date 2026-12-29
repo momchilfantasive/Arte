@@ -15,7 +15,7 @@
     {
       "id": "pergolas",
       "name": "Pergolas",
-      "description": "A more defined outdoor room, tailored to the architecture, for shade and shelter over a terrace or garden.",
+      "description": "A more defined outdoor room, free-standing or fixed to the house. Bioclimatic pergolas have turning slats that let in light and air, or close against the rain.",
       "goodFor": "Outdoor living rooms · Year-round use · Gardens",
       "num": "02",
       "href": "contact.html?interest=outdoor",
@@ -78,8 +78,8 @@
   "faq": [
     {
       "q": "Should I choose an awning, a pergola or an outdoor screen?",
-      "a": "Awnings give flexible shade that retracts when you don’t need it. Pergolas create a more defined outdoor room. Screens shade and add privacy on vertical openings. Many terraces combine them; we’ll suggest what fits the way you use the space.",
-      "confirm": "General guidance; confirm the pergola types offered (e.g. fixed or adjustable roofs) before adding detail."
+      "a": "Awnings give flexible shade that retracts when you don’t need it. Pergolas create a more defined outdoor room; bioclimatic models have slats that turn to control sun and air and close against the rain. Screens shade and add privacy on vertical openings. Many terraces combine them.",
+      "confirm": "Bioclimatic description from artedellusso.es."
     },
     {
       "q": "Can I see the systems and fabrics before I decide?",
@@ -93,13 +93,13 @@
     },
     {
       "q": "Can awnings and screens be motorised?",
-      "a": "Many awnings and screens can be fitted with a motor, which is especially practical for large systems. Whether it suits your terrace depends on the product and the power supply, and we’ll advise on the options.",
-      "confirm": "Confirm motorised and automation options offered (remote, sensors); do not name brands until confirmed."
+      "a": "Yes. Awnings and outdoor screens can run on a motor, by remote or app, and there are battery and solar-powered options. Our bioclimatic pergolas are fully electric. We’ll advise on what suits your terrace and power supply.",
+      "confirm": "From artedellusso.es (motorisation, bioclimatic pergolas); confirm current options."
     },
     {
       "q": "What about wind?",
-      "a": "Awnings and screens are made for shade, and how exposed your terrace is affects which systems are suitable and how they should be used. We look at the setting during the survey and explain how to use your system safely.",
-      "confirm": "Confirm any wind-related guidance or options the client wants to state; avoid ratings or guarantees until confirmed."
+      "a": "Awnings are made for shade, not for strong wind. We can fit a wind sensor that retracts the awning automatically when the wind picks up, and we look at how exposed your terrace is before suggesting a system.",
+      "confirm": "Wind sensor is used in the client's Milla de Oro project; confirm which systems it is offered with. No wind ratings until confirmed."
     },
     {
       "q": "Do I need permission for an awning or pergola?",

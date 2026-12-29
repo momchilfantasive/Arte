@@ -12,6 +12,8 @@ const imagesLoaded = () =>
 export function runPreloader() {
   const el = document.querySelector('[data-preloader]');
   if (!el) return Promise.resolve();
+  // reading pages (articles, legal): visitors land here from search, so no intro
+  if (document.querySelector('[data-no-preloader]')) { el.remove(); return Promise.resolve(); }
   if (reducedMotion) return quickPreloader(el);
 
   lenis.stop();

@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <script>
+    /* light theme only (CD decision 2026-10-26); dark styles are kept but unused */
+    document.documentElement.dataset.site = 'light';
+  </script>
+  <title>{{title}} — Arte del Lusso</title>
+  <meta name="description" content="{{summary}}" />
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500&family=Newsreader:opsz,wght@6..72,300;6..72,400&display=swap" rel="stylesheet" />
+  <script type="module" src="./src/js/main.js"></script>
+</head>
+<body>
+<div data-barba="wrapper">
+  <!-- @include partials/shell-top.html -->
+
+  <main data-barba="container" data-barba-namespace="article" data-no-preloader>
+    <!-- Template: one page per file in content/blog/en -->
+    <article class="section art" data-bg="light">
+      <div class="container">
+        <header class="art_head">
+          <nav class="breadcrumb l1" aria-label="Breadcrumb"><a href="journal.html">Journal</a> / {{topicName}}</nav>
+          <h1 class="h1 art_title">{{title}}</h1>
+          <p class="l1 text-muted">{{author}} · <time datetime="{{date}}">{{day}}</time> · {{minutes}} min read</p>
+        </header>
+        <div class="art_img img-w"><img src="{{image}}" alt="" class="img" /></div>
+        <div class="grid art_g">
+          <aside class="art_toc" aria-label="In this article">
+            <div class="l1 text-muted">In this article</div>
+            <ol>{{{contents}}}</ol>
+          </aside>
+          <div class="art_body">{{{body}}}
+            <p class="art_next"><a href="{{topicHref}}" class="link-line" data-hover-roll><span class="nav-item_label"><span class="l1">See {{topicTitle}}</span><span class="l1">See {{topicTitle}}</span></span><span class="dot"></span></a><a href="contact.html" class="link-line" data-hover-roll><span class="nav-item_label"><span class="l1">Ask our team</span><span class="l1">Ask our team</span></span></a></p>
+          </div>
+        </div>
+      </div>
+      <script type="application/ld+json">{{{schema}}}</script>
+    </article>
+    <section class="section art-rel" data-bg="light">
+      <div class="container">
+        <h2 class="h2">Keep reading</h2>
+        <div class="jr_grid">{{{related}}}</div>
+        <div class="u-128"></div>
+      </div>
+    </section>
+
+    <!-- @include partials/footer.html -->
+  </main>
+
+  <!-- @include partials/shell-bottom.html -->
+</div>
+</body>
+</html>

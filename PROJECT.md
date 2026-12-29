@@ -21,6 +21,11 @@ Prototype website for Arte del Lusso (curtains, blinds, outdoor shading, carpets
 - “For professionals” opens partners.artedellusso.es directly (CD, 2026-12-29); `/professionals` redirects there and `professionals.html` is no longer linked.
 - Current site audit and gaps: `docs/content-audit.md`.
 
+- Languages: English and Spanish certain, Russian to be confirmed (CD, 2026-12-29). CMS: Sanity, after layout approval. The whole blog must be migrated.
+- Figures on the About page: 10+ years, 100+ projects (CD; placeholder until the client confirms). Not used: 500+, 5 stars.
+- Blog, legal texts and images are imported by `tools/import-content.py` into `content/blog/{en,es}` and `content/legal` (60 English, 55 Spanish articles; word-for-word check passed). English is published at `journal-<slug>.html`; Spanish waits for the Spanish site.
+- **The preview is hidden from search engines** (`X-Robots-Tag: noindex` in `vercel.json`): remove at launch, and make the old-address redirects permanent.
+
 ## Open questions and blockers
 | Item | Owner | Next step |
 |---|---|---|
@@ -36,6 +41,8 @@ Prototype website for Arte del Lusso (curtains, blinds, outdoor shading, carpets
 | Curtain brochures / catalogues | Client | Not published yet; page links to the partner site and a professional enquiry instead of downloads |
 | Villa Albinoni page | Client | Architect and interior designer names (shown as “To be confirmed”); real reels to replace the two labelled samples; whether `img/albinoni.jpg` (hero, home, projects, curtains) shows this villa — it is not among the client’s photos of the project |
 | Project carousels on solution pages (built for 15–20 projects each) | Client + CD | Approve naming the projects and designers (`confirm` in `content/projects.json`); only Villa Albinoni has its own page, the rest open the photo full screen until theirs exist |
+| Blog | SEO agency / client | Search Console access; the 5 articles without Spanish; one article links to a Google Drive folder; topics were assigned by us |
+| Legal pages | Client’s lawyer | Texts copied unchanged from the current site; must be updated for the new forms, cookies and CMS |
 | Outdoor page facts and imagery | Client | FAQ `confirm` notes in `content/outdoor.json` (survey/installation charges, motorisation and wind guidance, approvals wording, lead times, maintenance, aftersales); name the villa in the awning footage; pergola and outdoor-screen photography (entries are text-only until then) |
 
 ## Prototype reality

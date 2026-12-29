@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <script>
+    /* light theme only (CD decision 2026-10-26); dark styles are kept but unused */
+    document.documentElement.dataset.site = 'light';
+  </script>
+  <title>About us — Arte del Lusso, Marbella</title>
+  <meta name="description" content="Arte del Lusso makes and installs curtains, blinds, carpets and outdoor shading on the Costa del Sol. Meet Svetlana Sukhotina and the team in San Pedro de Alcántara." />
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500&family=Newsreader:opsz,wght@6..72,300;6..72,400&display=swap" rel="stylesheet" />
+  <script type="module" src="./src/js/main.js"></script>
+</head>
+<body>
+<div data-barba="wrapper">
+  <!-- @include partials/shell-top.html -->
+
+  <main data-barba="container" data-barba-namespace="about">
+    <!-- 1. HERO: the team at work in the showroom -->
+    <section class="section hero is-short theme_on-color" data-bg="color">
+      <div class="hero_bg" data-hero-bg>
+        <img src="img/about/showroom-team.jpg" alt="The Arte del Lusso team with a client at the fabric table in the San Pedro de Alcántara showroom" class="img" />
+        <div class="hero_shade"></div><div class="grad-top"></div><div class="grad-bot"></div>
+      </div>
+      <div class="container hero_c">
+        <div class="grid hero_b">
+          <div class="hero_eyebrow l1" data-hero-fade>About us</div>
+          <h1 class="h1 hero_title" data-hero-title>People who care how the light falls.</h1>
+          <div class="hero_text" data-hero-fade><p class="p1">Made-to-measure curtains, blinds, carpets and outdoor shading for homes and businesses on the Costa del Sol.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. STORY + figures -->
+    <section class="section abt" data-bg="light">
+      <div class="container">
+        <div class="u-128"></div>
+        <div class="grid abt_g">
+          <h2 class="h1 abt_t" data-reveal>From the first fabric sample to support after installation.</h2>
+          <div class="abt_b" data-reveal-fade>
+            <p class="p1">For more than ten years we have helped people on the coast finish their homes and workplaces. We choose the materials with you, measure on site, install with our own fitters and stay in touch afterwards.</p>
+            <p class="p1">Some projects are one window. Others are a whole villa, inside and out. Both get the same attention.</p>
+          </div>
+        </div>
+        <div class="u-96"></div>
+        <dl class="abt_facts" data-reveal-fade>
+          <div><dt class="p1 text-muted">years on the Costa del Sol</dt><dd class="a2">10+</dd></div>
+          <div><dt class="p1 text-muted">completed projects</dt><dd class="a2">100+</dd></div>
+          <div><dt class="p1 text-muted">showrooms in San Pedro de Alcántara</dt><dd class="a2">2</dd></div>
+        </dl>
+        <div class="u-128"></div>
+      </div>
+    </section>
+
+    <!-- 3. FOUNDER -->
+    <section class="section abt" data-bg="light">
+      <div class="container">
+        <div class="grid pover_g">
+          <figure class="pover_b abt_q">
+            <blockquote class="h2">“From our very first project to today, Arte del Lusso has been built on craftsmanship, creativity, and care. I’m proud of the team behind every design — and grateful to the clients who’ve trusted us to bring their vision to life.”</blockquote>
+            <figcaption><p class="h3">Svetlana Sukhotina</p><p class="p1 text-muted">CEO &amp; Creative Director</p></figcaption>
+          </figure>
+          <div class="pover_img img-w" data-clip-reveal data-parallax-img><img src="img/about/svetlana.jpg" alt="Svetlana Sukhotina, CEO and Creative Director of Arte del Lusso" class="img" loading="lazy" /></div>
+        </div>
+        <div class="u-128"></div>
+      </div>
+    </section>
+
+    <!-- 4. HOW WE WORK -->
+    <section class="section abt" data-bg="light">
+      <div class="container">
+        <div class="grid pover_g is-reverse">
+          <div class="pover_b">
+            <h2 class="h1" data-reveal>How we work with you</h2>
+            <ol class="abt_steps" data-reveal-fade>
+              <li><h3 class="h3">Design consultation</h3><p class="p1">We talk through the room and put the specification together with you, at home or in the showroom.</p></li>
+              <li><h3 class="h3">Technical survey</h3><p class="p1">Our installer visits to check every measurement, shape and angle.</p></li>
+              <li><h3 class="h3">Installation</h3><p class="p1">We fit everything precisely and show you how it works.</p></li>
+              <li><h3 class="h3">Aftercare</h3><p class="p1">You keep a direct contact with us once the work is done.</p></li>
+            </ol>
+          </div>
+          <div class="pover_img img-w" data-clip-reveal data-parallax-img><img src="img/about/samples.jpg" alt="Two members of the team comparing fabric books and samples" class="img" loading="lazy" /></div>
+        </div>
+        <div class="u-96"></div>
+      </div>
+    </section>
+
+    <section class="section cta is-plain" data-bg="light">
+      <!-- @include partials/bg-logo.html -->
+      <div class="container cta_c">
+        <div class="u-128"></div>
+        <div class="grid">
+          <div class="l1 cta_eyebrow">Come and meet us</div>
+          <h2 class="h1 cta_title" data-reveal>Tell us about your space.</h2>
+          <p class="p1 cta_lede" data-reveal-fade>We recommend booking ahead, especially from April to September.</p>
+        </div>
+        <div class="u-48"></div>
+        <div class="grid"><div class="cta_desc"><a href="contact.html" class="link-line" data-hover-roll><span class="nav-item_label"><span class="l1">Book a consultation</span><span class="l1">Book a consultation</span></span><span class="dot"></span></a><a href="showrooms.html" class="link-line" data-hover-roll><span class="nav-item_label"><span class="l1">Visit our showrooms</span><span class="l1">Visit our showrooms</span></span></a></div></div>
+        <div class="u-128"></div>
+      </div>
+    </section>
+
+    <!-- @include partials/footer.html -->
+  </main>
+
+  <!-- @include partials/shell-bottom.html -->
+</div>
+</body>
+</html>

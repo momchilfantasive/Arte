@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <script>
+    /* light theme only (CD decision 2026-10-26); dark styles are kept but unused */
+    document.documentElement.dataset.site = 'light';
+  </script>
+  <title>{{title}} — Arte del Lusso</title>
+  <meta name="description" content="{{summary}}" />
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500&family=Newsreader:opsz,wght@6..72,300;6..72,400&display=swap" rel="stylesheet" />
+  <script type="module" src="./src/js/main.js"></script>
+</head>
+<body>
+<div data-barba="wrapper">
+  <!-- @include partials/shell-top.html -->
+
+  <main data-barba="container" data-barba-namespace="legal" data-no-preloader>
+    <!-- Template: one page per file in content/legal. Texts copied unchanged from the current site. -->
+    <article class="section art" data-bg="light">
+      <div class="container">
+        <header class="art_head"><h1 class="h1 art_title">{{title}}</h1></header>
+        <div class="grid art_g">
+          <nav class="art_toc" aria-label="Legal pages"><ol>
+            <li><a href="privacy-policy.html">Privacy policy</a></li>
+            <li><a href="legal-notice.html">Legal notice</a></li>
+            <li><a href="cookies-policy.html">Cookies policy</a></li>
+          </ol></nav>
+          <div class="art_body is-legal">{{{body}}}</div>
+        </div>
+        <div class="u-128"></div>
+      </div>
+    </article>
+
+    <!-- @include partials/footer.html -->
+  </main>
+
+  <!-- @include partials/shell-bottom.html -->
+</div>
+</body>
+</html>

@@ -2,30 +2,63 @@
   "_note": "Curtains & voiles page content (rendered at build time by @each / @faq-schema in vite.config.js). Plain-text fields only. 'confirm' lists facts the client must confirm before launch; it is never rendered.",
   "options": [
     {
-      "id": "sheers", "layout": "is-lead", "name": "Sheer curtains & voiles",
+      "id": "sheers",
+      "layout": "is-lead",
+      "name": "Sheer curtains & voiles",
       "description": "For softer daylight, texture and a sense of openness. Sheers filter the light without closing the room off from the view.",
       "goodFor": "Living and dining rooms · Large windows · Rooms you use by day",
-      "image": "img/quinta.jpg", "alt": "Floor-to-ceiling sheer voiles filtering daylight in a dining room"
+      "image": "img/quinta.jpg",
+      "alt": "Floor-to-ceiling sheer voiles filtering daylight in a dining room"
     },
     {
-      "id": "privacy", "layout": "is-second", "name": "Dim-out & blackout",
+      "id": "privacy",
+      "layout": "is-second",
+      "name": "Dim-out & blackout",
       "description": "For rooms where privacy or stronger light control matters. Heavier fabrics and linings soften or block the light when you need it.",
       "goodFor": "Bedrooms · Media rooms · Rental properties",
-      "image": "img/montemayor.jpg", "alt": "Full-length grey curtains and sheer voiles framing the windows of a bedroom"
+      "image": "img/montemayor.jpg",
+      "alt": "Full-length grey curtains and sheer voiles framing the windows of a bedroom"
     }
   ],
   "details": [
-    { "name": "Fabric & transparency", "description": "How much light passes through, how the weave looks against the window and how the fabric feels in the room." },
-    { "name": "Colour & finish", "description": "Colours change with daylight. Comparing samples in the room or in our showroom makes the choice easier." },
-    { "name": "Heading & fall", "description": "The way the top of the curtain is made decides how the folds form and how the fabric hangs to the floor." },
-    { "name": "Tracks & fitting", "description": "Ceiling or wall, discreet or visible: the track is chosen around the window, the ceiling and how far the curtain should draw back." },
-    { "name": "Manual or motorised", "description": "For tall or hard-to-reach windows, or simply for convenience, curtains can be opened by hand or with a motorised track." }
+    {
+      "name": "Fabric & transparency",
+      "description": "From light voile and linen to dim-out and blackout, with Spanish and other European fabrics. Each one filters the light and moves differently."
+    },
+    {
+      "name": "Colour & finish",
+      "description": "Colours change with daylight. Comparing samples in the room or in our showroom makes the choice easier."
+    },
+    {
+      "name": "Heading & fall",
+      "description": "A wave heading gives smooth, even folds; single or double pinch pleats look more classic. The choice decides how the fabric hangs to the floor."
+    },
+    {
+      "name": "Tracks & fitting",
+      "description": "Ceiling or wall, discreet or visible: the track is chosen around the window, the ceiling and how far the curtain should draw back."
+    },
+    {
+      "name": "Manual or motorised",
+      "description": "For tall or hard-to-reach windows, or simply for convenience, curtains can be opened by hand or with a motorised track."
+    }
   ],
   "process": [
-    { "name": "Talk about the room", "description": "Your windows, the light, the privacy you need and the way you use the space." },
-    { "name": "Compare the options", "description": "See fabrics, colours and tracks side by side, in our showroom or at your property." },
-    { "name": "Measure & propose", "description": "We measure the windows and prepare a proposal for the fabrics, making and fitting." },
-    { "name": "Install & support", "description": "Careful installation and finishing, with a direct point of contact afterwards." }
+    {
+      "name": "Talk about the room",
+      "description": "Your windows, the light, the privacy you need and the way you use the space."
+    },
+    {
+      "name": "Compare the options",
+      "description": "See fabrics, colours and tracks side by side, in our showroom or at your property."
+    },
+    {
+      "name": "Measure & propose",
+      "description": "We measure the windows and prepare a proposal for the fabrics, making and fitting."
+    },
+    {
+      "name": "Install & support",
+      "description": "Careful installation and finishing, with a direct point of contact afterwards."
+    }
   ],
   "faq": [
     {
@@ -50,8 +83,8 @@
     },
     {
       "q": "Can curtains be motorised?",
-      "a": "Many curtains can be fitted to a motorised track, which is especially practical for tall windows or rooms you want to control easily. Whether it suits your window depends on the space, the fabric and the power supply, and we’ll advise on the options.",
-      "confirm": "Confirm the motorised systems and control options offered; do not name brands until confirmed."
+      "a": "Yes. We fit electric tracks from Somfy, Silent Gliss and Mottura, which you can run by remote, app or voice and connect to a smart home system. They are especially practical for tall or wide windows. We’ll check the space, the fabric and the power supply before recommending one.",
+      "confirm": "Brands and controls from artedellusso.es (motorisation, electric tracks); confirm they are current."
     },
     {
       "q": "What affects the price of made-to-measure curtains?",

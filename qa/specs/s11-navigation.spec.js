@@ -2,7 +2,7 @@
 import { test, expect, open, frameRecorder, QUICK } from '../helpers.js';
 
 test.use({ video: QUICK ? 'retain-on-failure' : 'on' }); // full runs keep video as evidence
-const all = ['solutions.html', 'curtains.html', 'villa-albinoni.html', 'outdoor.html', 'projects.html', 'showrooms.html', 'showroom-interiors.html', 'showroom-outdoor.html', 'professionals.html', 'contact.html'];
+const all = ['solutions.html', 'curtains.html', 'villa-albinoni.html', 'outdoor.html', 'projects.html', 'showrooms.html', 'showroom-interiors.html', 'showroom-outdoor.html', 'about.html', 'journal.html', 'journal-curtains-vs-blinds.html', 'contact.html'];
 // Quick: one page per template (solution, project, listing, showroom, booking)
 const pages = QUICK ? ['solutions.html', 'curtains.html', 'villa-albinoni.html', 'projects.html', 'showroom-interiors.html', 'contact.html'] : all;
 

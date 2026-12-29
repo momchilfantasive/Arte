@@ -4,3 +4,4 @@ dist
 qa/artifacts/
 qa/test-results/
 playwright-report/
+.import-cache/

@@ -9,20 +9,8 @@
       "destination": "/solutions.html"
     },
     {
-      "source": "/solutions/curtains",
-      "destination": "/curtains.html"
-    },
-    {
-      "source": "/solutions/outdoor",
-      "destination": "/outdoor.html"
-    },
-    {
       "source": "/projects",
       "destination": "/projects.html"
-    },
-    {
-      "source": "/projects/villa-albinoni",
-      "destination": "/villa-albinoni.html"
     },
     {
       "source": "/showrooms",
@@ -33,15 +21,24 @@
       "destination": "/contact.html"
     },
     {
-      "source": "/showrooms/interiors",
-      "destination": "/showroom-interiors.html"
+      "source": "/about",
+      "destination": "/about.html"
     },
     {
-      "source": "/showrooms/outdoor",
-      "destination": "/showroom-outdoor.html"
+      "source": "/journal",
+      "destination": "/journal.html"
     }
   ],
   "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        }
+      ]
+    },
     {
       "source": "/assets/(.*)",
       "headers": [
@@ -61,6 +58,226 @@
     {
       "source": "/professionals.html",
       "destination": "https://partners.artedellusso.es/en",
+      "permanent": false
+    },
+    {
+      "source": "/solutions/curtains",
+      "destination": "/curtains.html",
+      "permanent": false
+    },
+    {
+      "source": "/solutions/outdoor",
+      "destination": "/outdoor.html",
+      "permanent": false
+    },
+    {
+      "source": "/projects/villa-albinoni",
+      "destination": "/villa-albinoni.html",
+      "permanent": false
+    },
+    {
+      "source": "/showrooms/interiors",
+      "destination": "/showroom-interiors.html",
+      "permanent": false
+    },
+    {
+      "source": "/showrooms/outdoor",
+      "destination": "/showroom-outdoor.html",
+      "permanent": false
+    },
+    {
+      "source": "/blog",
+      "destination": "/journal.html",
+      "permanent": false
+    },
+    {
+      "source": "/blog/:slug",
+      "destination": "/journal-:slug.html",
+      "permanent": false
+    },
+    {
+      "source": "/es/blog/:slug",
+      "destination": "/journal-:slug.html",
+      "permanent": false
+    },
+    {
+      "source": "/about-us",
+      "destination": "/about.html",
+      "permanent": false
+    },
+    {
+      "source": "/contacts",
+      "destination": "/contact.html",
+      "permanent": false
+    },
+    {
+      "source": "/portfolio",
+      "destination": "/projects.html",
+      "permanent": false
+    },
+    {
+      "source": "/data-policy/legal-advice",
+      "destination": "/legal-notice.html",
+      "permanent": false
+    },
+    {
+      "source": "/data-policy/politica-de-cookies",
+      "destination": "/cookies-policy.html",
+      "permanent": false
+    },
+    {
+      "source": "/data-policy",
+      "destination": "/privacy-policy.html",
+      "permanent": false
+    },
+    {
+      "source": "/products/curtains/:path*",
+      "destination": "/curtains.html",
+      "permanent": false
+    },
+    {
+      "source": "/products/electric-tracks-and-poles",
+      "destination": "/curtains.html",
+      "permanent": false
+    },
+    {
+      "source": "/products/outdoor-systems/parasols",
+      "destination": "/solutions.html#parasols",
+      "permanent": false
+    },
+    {
+      "source": "/products/outdoor-systems/:path*",
+      "destination": "/outdoor.html",
+      "permanent": false
+    },
+    {
+      "source": "/products/blinds-and-shades/:path*",
+      "destination": "/solutions.html#blind-types",
+      "permanent": false
+    },
+    {
+      "source": "/products/motorization",
+      "destination": "/solutions.html#motorisation",
+      "permanent": false
+    },
+    {
+      "source": "/products/skylight-systems",
+      "destination": "/solutions.html#skylights",
+      "permanent": false
+    },
+    {
+      "source": "/products/filming",
+      "destination": "/solutions.html#skylights",
+      "permanent": false
+    },
+    {
+      "source": "/products/carpets",
+      "destination": "/solutions.html#carpets",
+      "permanent": false
+    },
+    {
+      "source": "/products/wallpapers",
+      "destination": "/solutions.html#wallcoverings",
+      "permanent": false
+    },
+    {
+      "source": "/products/:path*",
+      "destination": "/solutions.html",
+      "permanent": false
+    },
+    {
+      "source": "/es/about-us",
+      "destination": "/about.html",
+      "permanent": false
+    },
+    {
+      "source": "/es/contacts",
+      "destination": "/contact.html",
+      "permanent": false
+    },
+    {
+      "source": "/es/portfolio",
+      "destination": "/projects.html",
+      "permanent": false
+    },
+    {
+      "source": "/es/data-policy/legal-advice",
+      "destination": "/legal-notice.html",
+      "permanent": false
+    },
+    {
+      "source": "/es/data-policy/politica-de-cookies",
+      "destination": "/cookies-policy.html",
+      "permanent": false
+    },
+    {
+      "source": "/es/data-policy",
+      "destination": "/privacy-policy.html",
+      "permanent": false
+    },
+    {
+      "source": "/es/products/curtains/:path*",
+      "destination": "/curtains.html",
+      "permanent": false
+    },
+    {
+      "source": "/es/products/electric-tracks-and-poles",
+      "destination": "/curtains.html",
+      "permanent": false
+    },
+    {
+      "source": "/es/products/outdoor-systems/parasols",
+      "destination": "/solutions.html#parasols",
+      "permanent": false
+    },
+    {
+      "source": "/es/products/outdoor-systems/:path*",
+      "destination": "/outdoor.html",
+      "permanent": false
+    },
+    {
+      "source": "/es/products/blinds-and-shades/:path*",
+      "destination": "/solutions.html#blind-types",
+      "permanent": false
+    },
+    {
+      "source": "/es/products/motorization",
+      "destination": "/solutions.html#motorisation",
+      "permanent": false
+    },
+    {
+      "source": "/es/products/skylight-systems",
+      "destination": "/solutions.html#skylights",
+      "permanent": false
+    },
+    {
+      "source": "/es/products/filming",
+      "destination": "/solutions.html#skylights",
+      "permanent": false
+    },
+    {
+      "source": "/es/products/carpets",
+      "destination": "/solutions.html#carpets",
+      "permanent": false
+    },
+    {
+      "source": "/es/products/wallpapers",
+      "destination": "/solutions.html#wallcoverings",
+      "permanent": false
+    },
+    {
+      "source": "/es/products/:path*",
+      "destination": "/solutions.html",
+      "permanent": false
+    },
+    {
+      "source": "/es/blog",
+      "destination": "/journal.html",
+      "permanent": false
+    },
+    {
+      "source": "/es",
+      "destination": "/",
       "permanent": false
     }
   ]

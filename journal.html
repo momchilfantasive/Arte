@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <script>
+    /* light theme only (CD decision 2026-10-26); dark styles are kept but unused */
+    document.documentElement.dataset.site = 'light';
+  </script>
+  <title>Journal: ideas and guides for curtains, blinds and shade — Arte del Lusso</title>
+  <meta name="description" content="Practical guides and ideas from Arte del Lusso: choosing curtains and blinds, shading a terrace and making a room feel finished." />
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500&family=Newsreader:opsz,wght@6..72,300;6..72,400&display=swap" rel="stylesheet" />
+  <script type="module" src="./src/js/main.js"></script>
+</head>
+<body>
+<div data-barba="wrapper">
+  <!-- @include partials/shell-top.html -->
+
+  <main data-barba="container" data-barba-namespace="journal">
+    <!-- Cards for every article in content/blog (imported by tools/import-content.py) -->
+    <section class="section jr" data-bg="light">
+      <div class="container">
+        <div class="jr_head">
+          <div class="l1" data-hero-fade>Journal</div>
+          <h1 class="a2 jr_title" data-hero-title>Ideas for light, shade and home</h1>
+        </div>
+        <div class="jr_filter" role="group" aria-label="Filter by topic" data-journal-filter hidden data-hero-fade>
+          <button type="button" class="l1 jr_chip" data-topic="" aria-pressed="true">All</button>
+          <button type="button" class="l1 jr_chip" data-topic="curtains" aria-pressed="false">Curtains</button>
+          <button type="button" class="l1 jr_chip" data-topic="blinds" aria-pressed="false">Blinds</button>
+          <button type="button" class="l1 jr_chip" data-topic="outdoor" aria-pressed="false">Outdoor</button>
+          <button type="button" class="l1 jr_chip" data-topic="interiors" aria-pressed="false">Interiors</button>
+          <button type="button" class="l1 jr_chip" data-topic="guides" aria-pressed="false">Guides</button>
+          <button type="button" class="l1 jr_chip" data-topic="news" aria-pressed="false">News</button>
+        </div>
+        <div class="jr_grid" data-journal><!-- @journal-cards --></div>
+        <p class="l1 text-muted jr_count" data-journal-count aria-live="polite"></p>
+        <button type="button" class="link-line jr_more" data-journal-more hidden><span class="l1">Show more articles</span></button>
+        <div class="u-128"></div>
+      </div>
+    </section>
+
+    <!-- @include partials/footer.html -->
+  </main>
+
+  <!-- @include partials/shell-bottom.html -->
+</div>
+</body>
+</html>
