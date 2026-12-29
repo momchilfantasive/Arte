@@ -57,7 +57,7 @@ Prototype website for Arte del Lusso (curtains, blinds, outdoor shading, carpets
 - Public Vercel preview (`arte-woad.vercel.app`) and an earlier private Claude artifact existed before this record. Public build at time of recording: commit `d2792bc` and later.
 - Originality: code written for this project; no Lenval assets/copy/fonts. Fonts: Newsreader, Inter Tight (OFL). Logo, photos, videos and copy: client sources (artedellusso.es, partners.artedellusso.es, Sanity CDN, client handoff document) — use confirmed by the user in chat, not by written client permission.
 - Access control: none (public, unlisted URL).
-- **Outstanding:** human publishing approval and client confirmation of media rights are not recorded. Owner: creative director.
+- **Outstanding:** human publishing approval is not recorded (media rights for ARTE’s own project material are confirmed, see decisions). Owner: creative director.
 
 ## Baseline and evidence
 - Creative lock: not yet approved (see `CREATIVE.md`).
