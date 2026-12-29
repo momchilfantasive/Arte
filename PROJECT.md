@@ -24,6 +24,7 @@ Prototype website for Arte del Lusso (curtains, blinds, outdoor shading, carpets
 - Languages: English and Spanish certain, Russian to be confirmed (CD, 2026-12-29). CMS: Sanity, after layout approval. The whole blog must be migrated.
 - Team: 4 cards on About (`content/team.json`), one page per person from `person.html` + `content/team/<slug>.json`. Only Svetlana for now; names, roles and photos of the other three are needed from the client.
 - Media rights: Svetlana confirmed to the CD that all project clients agreed to the photos and videos, which were made for portfolio and public use. ARTE’s own project photos and videos (website, partner site, Instagram, YouTube) may be used on the site. This does not cover manufacturer images (`*-supplier-temp.jpg`). Original files are still needed: Instagram cannot be downloaded without login.
+- Films: six from ARTE’s YouTube channel (`content/films.json`), loaded only on play. The cookies policy must mention YouTube before launch.
 - Figures on the About page: 10+ years, 100+ projects (CD; placeholder until the client confirms). Not used: 500+, 5 stars.
 - Blog, legal texts and images are imported by `tools/import-content.py` into `content/blog/{en,es}` and `content/legal` (60 English, 55 Spanish articles; word-for-word check passed). English is published at `journal-<slug>.html`; Spanish waits for the Spanish site.
 - **The preview is hidden from search engines** (`X-Robots-Tag: noindex` in `vercel.json`): remove at launch, and make the old-address redirects permanent.

@@ -24,12 +24,13 @@ import { initContactForm } from './modules/contact-form.js';
 import { initSiteTheme } from './modules/site-theme.js';
 import { initReels } from './modules/reels.js';
 import { initJournal } from './modules/journal.js';
+import { initFilms } from './modules/films.js';
 
 // Each page module receives the Barba container and may return a cleanup fn.
 const pageModules = [
   initHeaderTheme, initHero, initReveals, initParallax, initProjects, initSketch,
   initPurpose, initTabs, initLeaves, initFooter, initProjectList, initSlider,
-  initAccordion, initContactForm, initReels, initJournal,
+  initAccordion, initContactForm, initReels, initJournal, initFilms,
 ];
 
 let ctx;

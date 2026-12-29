@@ -1369,3 +1369,21 @@ body:has([data-no-preloader]) .preloader { display: none; }
 .abt_say { margin: 0; max-width: 66rem; display: grid; gap: 2.5rem; justify-items: start; }
 .abt_say blockquote { margin: 0; font-size: clamp(28px, 3.1rem, 60px); line-height: 1.12; }
 @media (max-width: 767px) { .abt_say blockquote { font-size: 28px; line-height: 1.2; } .person_quote { font-size: 24px; line-height: 1.25; } }
+
+/* Films (YouTube, click to load) */
+.films_grid { display: grid; grid-template-columns: 1fr 1fr; gap: 4rem var(--gap); margin-top: 3rem; }
+.films_grid .film:first-child { grid-column: 1 / -1; }
+.film { margin: 0; scroll-margin-top: 6rem; }
+.film_frame { position: relative; aspect-ratio: 16 / 9; overflow: hidden; background: var(--c-dark); }
+.film_frame iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.film_play { position: absolute; inset: 0; display: block; }
+.film_play[hidden] { display: none; }
+.film_play .img { transition: filter 0.6s ease; }
+@media (hover: hover) { .film_play:hover .img { filter: brightness(0.88); } }
+.film_btn { position: absolute; left: 1.25rem; bottom: 1.25rem; min-height: 44px; display: flex; align-items: center; padding: 0 1.25rem; background: #fff; color: var(--c-dark); }
+.film figcaption { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 0.35rem 1.5rem; margin-top: 1rem; }
+.films_note { margin-top: 2.5rem; }
+@media (max-width: 767px) { .films_grid { grid-template-columns: 1fr; gap: 2.5rem; } }
+.films { padding-top: 1rem; }
+.pgrid_item { align-content: start; }
+@media (max-width: 767px) { .film_btn { left: 0.75rem; bottom: 0.75rem; padding: 0 1rem; } }

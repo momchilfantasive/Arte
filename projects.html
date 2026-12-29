@@ -57,32 +57,42 @@
               <div class="l1 text-muted">Marbella · Villa</div>
             </div>
           </a>
-          <div class="pgrid_item is-offset">
+          <a href="#film-madrisa" data-scroll-to data-tip="Watch" class="pgrid_item is-offset">
             <div class="pgrid_img img-w" data-clip-reveal><img src="img/madrisa.jpg" alt="Villa Madrisa project" class="img" data-parallax-inner loading="lazy" /></div>
             <div class="pgrid_cap">
               <h2 class="h3 pgrid_name">Villa Madrisa</h2>
-              <div class="l1 pgrid_status text-muted">Project story in preparation</div>
+              <div class="l1 pgrid_status">Watch the film</div>
               <div class="l1 text-muted">Nueva Andalucía · Villa</div>
             </div>
-          </div>
-          <div class="pgrid_item">
+          </a>
+          <a href="#film-montemayor" data-scroll-to data-tip="Watch" class="pgrid_item">
             <div class="pgrid_img img-w" data-clip-reveal><img src="img/montemayor.jpg" alt="Montemayor project" class="img" data-parallax-inner loading="lazy" /></div>
             <div class="pgrid_cap">
               <h2 class="h3 pgrid_name">Montemayor</h2>
-              <div class="l1 pgrid_status text-muted">Project story in preparation</div>
+              <div class="l1 pgrid_status">Watch the film</div>
               <div class="l1 text-muted">Benahavís · Villa</div>
             </div>
-          </div>
-          <div class="pgrid_item is-offset">
+          </a>
+          <a href="#film-la-quinta" data-scroll-to data-tip="Watch" class="pgrid_item is-offset">
             <div class="pgrid_img img-w" data-clip-reveal><img src="img/quinta.jpg" alt="La Quinta project" class="img" data-parallax-inner loading="lazy" /></div>
             <div class="pgrid_cap">
               <h2 class="h3 pgrid_name">Villa in La Quinta</h2>
-              <div class="l1 pgrid_status text-muted">Project story in preparation</div>
+              <div class="l1 pgrid_status">Watch the film</div>
               <div class="l1 text-muted">Benahavís · Villa</div>
             </div>
-          </div>
+          </a>
         </div>
         <div class="u-192"></div>
+      </div>
+    </section>
+
+    <!-- 3. FILMS: click to load (content/films.json) -->
+    <section class="section films" data-bg="light" id="films">
+      <div class="container">
+        <h2 class="h1" data-reveal>See the projects on film.</h2>
+        <div class="films_grid"><!-- @each content/films.json#projects partials/film.html --></div>
+        <p class="p1 text-muted films_note">Films play from YouTube, which may set its own cookies.</p>
+        <div class="u-128"></div>
       </div>
     </section>
 

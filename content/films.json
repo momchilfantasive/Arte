@@ -1,0 +1,55 @@
+{
+  "_note": "Films from ARTE's YouTube channel (@artedellussomarbella3512). They load from youtube-nocookie.com only after the visitor presses play. Another Madrisa film exists: 2WdWn-IcQng (same villa, 90s style title).",
+  "projects": [
+    {
+      "id": "montemayor",
+      "youtube": "wH9CLyYzrPA",
+      "name": "Villa in Montemayor",
+      "place": "Benahavís",
+      "length": "4:06",
+      "poster": "img/films/montemayor.jpg"
+    },
+    {
+      "id": "madrisa",
+      "youtube": "QXr7gHmwRDI",
+      "name": "Villa Madrisa",
+      "place": "Nueva Andalucía",
+      "length": "2:06",
+      "poster": "img/films/madrisa.jpg"
+    },
+    {
+      "id": "la-quinta",
+      "youtube": "-WByynEUV6Q",
+      "name": "Villa in La Quinta",
+      "place": "Benahavís",
+      "length": "2:15",
+      "poster": "img/films/la-quinta.jpg"
+    },
+    {
+      "id": "mira",
+      "youtube": "M2Y2o0d4PK4",
+      "name": "Mediterranean home with Mira",
+      "place": "Estepona",
+      "length": "2:28",
+      "poster": "img/films/mira.jpg"
+    },
+    {
+      "id": "new-project",
+      "youtube": "y8ahPP3lxvY",
+      "name": "Voiles, blinds, cushions and carpets",
+      "place": "Latest project",
+      "length": "3:09",
+      "poster": "img/films/new-project.jpg"
+    }
+  ],
+  "about": [
+    {
+      "id": "ten-years",
+      "youtube": "nyvWgpRmfas",
+      "name": "Ten years of Arte del Lusso",
+      "place": "Our anniversary",
+      "length": "8:26",
+      "poster": "img/films/ten-years.jpg"
+    }
+  ]
+}
