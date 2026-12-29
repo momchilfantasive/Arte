@@ -18,6 +18,9 @@ Prototype website for Arte del Lusso (curtains, blinds, outdoor shading, carpets
 
 - Solution page and project page layouts are **on hold for client review** (CD, 2026-12-29). Once approved they become the official templates; no further category or project pages until then.
 
+- “For professionals” opens partners.artedellusso.es directly (CD, 2026-12-29); `/professionals` redirects there and `professionals.html` is no longer linked.
+- Current site audit and gaps: `docs/content-audit.md`.
+
 ## Open questions and blockers
 | Item | Owner | Next step |
 |---|---|---|

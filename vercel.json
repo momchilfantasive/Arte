@@ -29,10 +29,6 @@
       "destination": "/showrooms.html"
     },
     {
-      "source": "/professionals",
-      "destination": "/professionals.html"
-    },
-    {
       "source": "/contact",
       "destination": "/contact.html"
     },
@@ -54,6 +50,18 @@
           "value": "public, max-age=31536000, immutable"
         }
       ]
+    }
+  ],
+  "redirects": [
+    {
+      "source": "/professionals",
+      "destination": "https://partners.artedellusso.es/en",
+      "permanent": false
+    },
+    {
+      "source": "/professionals.html",
+      "destination": "https://partners.artedellusso.es/en",
+      "permanent": false
     }
   ]
 }
